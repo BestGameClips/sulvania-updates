@@ -1,5 +1,10 @@
 # Actualités de Vyro
 
+## Deux profils dans le même monde
+**Partage local • 0.6.2**
+
+Dans ton monde, ouvre Échap → Partage LAN → Ce PC uniquement. Clique sur Ouvrir. Sur le second profil, va dans Multijoueur → Sur ce PC.
+
 ## Deux profils, deux parties
 **Profils • 0.6.1**
 

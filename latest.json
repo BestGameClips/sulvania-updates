@@ -1,8 +1,8 @@
 {
-  "version": "0.6.1",
-  "sha256": "5ed6fef23108c9b8b0bdd25606cf0f8006c5fd5c297f5b9895efec38cc2a5f8f",
-  "size": 18428271,
-  "signature": "auUmtmD/WO92D8bIXkLKcHRfRtPiyX7B086aqQ5EnN3LBvWu2Q3W4p/n4VTlx5bFIU0b33NMgLAHT7UBKAcwewDf38kUXBVqvmaiScXeeOo1raoTdbIBk4UZT7F2Oikz/bx99dsuWLILqhPFBYuSgNIuemTD7rtVEATRaOEsPwbm1OYD51DGaBmVBd+dqKUx9DLpgKVAose8Kvs3aRIPlvrteeXRCUmpE0+iysjbeOc8RULtpiPLAaY/fOeI+tMZGwewYMz0QfniaQ2E6erkIe2NpC9aVXgZQy9KFZshZJjdN+HnH41Y0TgCeCIOX+Jwxd75yD1+IO7gvE8hcvfe/NtgaRgtvlpMPfOMSagREYP4x28nWs9wdDD9xfD504zPc5owrbetrTsKjvFECVb2Igvgb6k9lY6eFdpmYAgG8eNpNdaeUBQo3fgy82mAk1lRbf8ahvxYd2m6PibKOaUtCN4+vWakKN8vpPLOpkxB8IFopJoEv4S3nuiCws2xInbm",
-  "installerSha256": "8f702b6daa948e4a9a3b720263f9bd9a1b67ce91b436039de1a1731df39946ce",
-  "installerSize": 40273249
+  "version": "0.6.2",
+  "sha256": "2a18ddf631c157445584108d2ef5d47ddb0cb44cf14bccdd1aeea3b39d8083f2",
+  "size": 18449700,
+  "signature": "QgG2Y/2ut4rexP43++160/SIV+aBIvL0j0eAj9VnCQ6Dz7QRJodC20zkUjk7+C6vRzyU0e5QKbWBfFVrhUgmfhJxrmTrl94PqUAVhNH14HPfPD/DJ9HZ6mgGB1vEz4MbK1xEJ8cVbOiF7OfImr3/DIhpA4OQDXJYsWDJS4CfGRJHjRwmutTgXL8aI3QjpTawFs9OdD4x9pzCloreg7yqMqBDjqj4EhZaxGD/IOu1/6OYieWlcJ1tNk995S/FL4vK9OyVhnVgJDesm2hqe9QrhvDvN90VyjDV4XzSigjEI8fr+wZ6UGkPjMV0hl7VtPVS8zOs67rnp0wsn4Zyq70Dok59Vrg5owoEuxViHicd7Qj8AFWqimcxWN86mIuWaK3hjrCEh2MpT1eDH535aBGqCCVGsjsUuTYO4NTjFUjgF0i/CCdYnfDblbb1Jp91i92ersmN15YvmU/KDNJDtj8t9RLOip9a9jUfFhjjpFlj3dZvc4y3QrClDisF5/FOQ5Uw",
+  "installerSha256": "38993d48362fd0fa3d29a9d39faaff81d0ca2bcd3f9fb5074b34320b4aac09f5",
+  "installerSize": 40278259
 }
