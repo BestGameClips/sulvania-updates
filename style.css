@@ -1,0 +1,50 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--muted:#c0b9d1;--violet:#c7a5ff;--line:#ffffff1a;scroll-behavior:smooth}
+body{margin:0;color:white;background:#100e19;font:16px/1.6 "Segoe UI",system-ui,sans-serif}
+.wrap{width:min(1180px,88%);margin:auto}
+a{color:inherit;text-decoration:none}
+a:hover,summary:hover{color:#d8baff}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #e4caff;outline-offset:5px}
+header{position:absolute;inset:0 0 auto;z-index:2;background:#100b1e6e;border-bottom:1px solid var(--line);backdrop-filter:blur(20px)}
+nav,footer,.actions,.eyebrow{display:flex;align-items:center;gap:32px}
+nav{height:80px;font-weight:600;font-size:15px}
+nav a:first-child{margin-right:auto}
+img{display:block;max-width:100%;height:auto}
+.small{padding:9px 18px;border:1px solid #ffffff52;background:#ffffff10;border-radius:11px}
+.hero{background:linear-gradient(0deg,#100e19,transparent 28%),linear-gradient(90deg,#0e091ce8 0%,#130e24aa 36%,transparent 77%),url(banniere.png) 74% center/cover;display:flex;align-items:center;padding:150px 0 100px;min-height:clamp(600px,80vh,860px)}
+.eyebrow{gap:12px;color:var(--violet);font-size:12px;font-weight:750;letter-spacing:2.1px}
+.dot{width:7px;height:7px;border-radius:100%;background:#c59afa;box-shadow:0 0 15px #ae72ff}
+h1,h2,h3{letter-spacing:-.05em;line-height:1.04;margin:20px 0}
+h1{font-size:clamp(62px,7vw,108px);max-width:9em}
+em{display:block;font-style:normal;color:#dfc5ff}
+h2{font-size:clamp(34px,4vw,54px);margin-bottom:32px}
+h3{font-size:24px;line-height:1.18}
+p{color:var(--muted)}
+.hero p{max-width:490px;font-size:18px;color:#e3dded}
+.actions{margin:32px 0 13px;font-weight:650;gap:24px}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:12px;background:#8650ec;padding:16px 24px;border-radius:12px;box-shadow:inset 0 1px 0 #ffffff45,0 6px 35px #6f31cf47;font-weight:700}
+.cta:hover{background:#9965ff;color:white}
+small{color:var(--muted)}
+#maintenance{color:#ffdcad;font-size:14px}
+.preview,.install{display:grid;grid-template-columns:36% 1fr;gap:7%;align-items:center;padding:84px 0}
+figure{margin:0;border:1px solid #ad89ee57;border-radius:18px;overflow:hidden;box-shadow:0 30px 120px #6935bd3b}
+button{color:white;background:none;border:1px solid transparent;border-left:3px solid #483958;font:inherit;width:100%;text-align:left;cursor:pointer;padding:15px 20px}
+button strong{font-size:18px}button span{display:block;color:var(--muted);font-size:15px;margin-top:3px}
+button:hover{background:#ffffff07}
+button[aria-pressed=true]{border-color:#b289ff35;border-left-color:#b785ff;background:linear-gradient(110deg,#3b2959,#221b32);border-radius:0 14px 14px 0}
+#actus{padding:70px 0;border-block:1px solid var(--line)}
+#news{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+article{background:linear-gradient(145deg,#282037,#191524);border:1px solid #cfa8ff29;border-radius:16px;padding:27px}
+article small{color:var(--violet);font-weight:600}
+article p{margin:0;white-space:pre-line}
+.install{grid-template-columns:40% 1fr}
+.install .cta{margin-top:12px}
+details{border-bottom:1px solid var(--line);padding:18px 0;min-width:0}
+summary{cursor:pointer;font-weight:600;font-size:17px}
+code{overflow-wrap:anywhere;color:#d4beff;font-size:13px;white-space:pre-wrap}
+footer.wrap{padding:34px 0;border-top:1px solid var(--line);font-size:15px}
+footer a{margin-left:auto}
+@media(max-width:850px){.preview,.install,#news{grid-template-columns:1fr;gap:25px}.hero{background-position:72% center}.preview,.install,#actus{padding:50px 0}nav{gap:16px}.hero p{text-shadow:0 1px 5px #080110}}
+@media(max-width:620px){nav{height:65px;font-size:14px}nav a:first-child img{width:85px}nav a[href="#apercu"],nav #discord{display:none}.small{padding:7px 10px}.hero{background-image:linear-gradient(0deg,#100e19 0%,#150c24df 42%,#100e1917 95%),url(banniere.png);background-position:80% 0;padding:235px 0 40px}.hero p{font-size:16px}.actions,footer.wrap{flex-wrap:wrap;gap:16px}.cta{width:100%;padding:15px 12px}.more{display:none}.eyebrow{font-size:10px;letter-spacing:1.4px}footer a{margin:0}figure{border-radius:10px}h1{font-size:15vw}}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}}
+@media(max-width:370px){nav a[href="#actus"]{display:none}.cta{font-size:14px}.actions{gap:0}.hero .eyebrow{letter-spacing:.5px}}

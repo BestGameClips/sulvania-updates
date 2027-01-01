@@ -1,18 +1,16 @@
-# Actualités de Sulvania
+# Actualités de Vyro
 
-## Bienvenue dans la vallée
-**Sulvania • 0.5.1**
+## Deux profils, deux parties
+**Profils • 0.6.1**
 
-La barre personnalisée est de retour. Utilise la roue dentée pour régler la mémoire du jeu et personnaliser ta bannière.
+Lance un monde en solo, choisis un autre profil puis clique sur Jouer. Chaque fenêtre conserve son pseudo et ses mondes.
 
-## Une instance dédiée
-**Minecraft • Jeu local**
+## La vallée arrive en jeu
+**Vyro Client • Fabric 26.2**
 
-Tes mondes et tes mods restent dans le dossier du jeu Sulvania. Ouvre-le depuis les paramètres.
+La bannière Vyro accompagne le démarrage du jeu. Les options, les listes et le menu pause reprennent le violet du launcher.
 
-## Les nouveautés du launcher
-**Journal des mises à jour**
+## Retrouve tes sauvegardes
+**Guide • Windows**
 
-- Les actualités sont actualisées automatiquement depuis GitHub Pages.
-- Sélectionne ton pseudo dans Profils.
-- Consulte les journaux du jeu dans Maintenance.
+Choisis un profil puis ouvre Paramètres et Dossier du jeu. Le profil Dev conserve les mondes du premier dossier partagé.

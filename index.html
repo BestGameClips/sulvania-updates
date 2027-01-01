@@ -1,9 +1,45 @@
-<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sulvania Launcher</title><style>
-body{background:radial-gradient(ellipse at top right,#412663,#110e1c 70%);color:white;min-height:100vh;margin:0;display:grid;place-items:center;font:17px/1.6 system-ui}main{max-width:640px;padding:32px}h1{font-size:clamp(36px,7vw,68px);line-height:1.04;margin:22px 0}p{color:#d5c9e6}small{color:#caaffc;letter-spacing:3px}a{display:inline-block;background:#8754ed;color:white;border-radius:12px;padding:13px 22px;text-decoration:none;font-weight:bold}a:hover{background:#9768ff}code{overflow-wrap:anywhere;font-size:13px}
-</style><main><small>WINDOWS  /  JAVA 25</small><h1>Sulvania Launcher</h1>
-<p>Un espace dédié à tes parties locales Minecraft Java. Choisis ton profil et ta version, puis lance le jeu.</p>
-<a id="download">Chargement…</a><p>Place le fichier dans un dossier accessible en écriture. Lance-le avec Java 25.</p>
-<code>java -jar Sulvania-Launcher.jar</code><p id="hash"></p>
-<p>Projet indépendant. Minecraft est distribué séparément. Une session locale ne permet pas de rejoindre les serveurs qui exigent un compte Microsoft.</p></main>
-<script>fetch('latest.json').then(r=>r.json()).then(v=>{if(!/^\d+\.\d+\.\d+$/.test(v.version))throw Error();const a=document.querySelector('a');a.textContent='Télécharger la version '+v.version;a.href=v.version+'/Sulvania-Launcher.jar';const c=document.createElement('code');c.textContent='SHA-256 · '+v.sha256;document.querySelector('#hash').append(c)}).catch(()=>document.querySelector('a').textContent='Version indisponible')</script></html>
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vyro — Launcher et client pour Minecraft Java</title>
+<meta name="description" content="Lance plusieurs profils Minecraft Java avec Vyro. Mondes, mods et options séparés, client Fabric 26.2 et interface personnalisée sous Windows.">
+<meta name="theme-color" content="#110e1c">
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<header><nav class="wrap"><a href="#accueil" aria-label="Accueil Vyro"><img src="vyro.png" alt="Vyro" width="116"></a>
+<a href="#apercu">Le launcher</a><a href="#actus">Actualités</a><a id="discord" hidden>Discord ↗</a>
+<a class="small" href="#installation">Installation ↓</a></nav></header>
+<main>
+<section class="hero" id="accueil">
+<div class="wrap"><div class="eyebrow"><span class="dot"></span> MINECRAFT JAVA <span> / </span> FABRIC 26.2</div>
+<h1>Vyro <em>Launcher</em></h1>
+<p>Un profil pour ton monde solo, un autre pour jouer entre amis. Garde tes parties ouvertes en même temps, chacune avec ses mods et ses réglages.</p>
+<div class="actions"><a class="cta" id="download" href="#installation"><svg width="20" height="20" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path d="M1 3L9 2V9H1ZM11 1.8L19 1V9H11ZM1 11H9V18L1 17ZM11 11H19V19L11 18.2Z"/></svg>Télécharger pour Windows</a><a class="more" href="#apercu">Découvrir ↓</a></div>
+<small id="build">Windows x64 · Java inclus dans l’installateur</small>
+<p id="maintenance" hidden></p>
+</div></section>
+<section class="wrap preview" id="apercu">
+<div class="intro"><div class="eyebrow">01 &nbsp; / &nbsp; LE LAUNCHER</div><h2>À chacun sa partie.</h2>
+<div id="choices">
+<button data-photo="accueil" aria-pressed="true"><strong>Accueil</strong><span>Choisis ta version et retrouve les dernières annonces avant de jouer.</span></button>
+<button data-photo="profils" aria-pressed="false"><strong>Profils locaux</strong><span>Change de pseudo et lance un second client sans interrompre le premier.</span></button>
+<button data-photo="options" aria-pressed="false"><strong>Personnalisation</strong><span>Ajuste la mémoire par profil et choisis le fond de ton launcher.</span></button>
+</div></div>
+<figure><img id="photo" src="accueil.png" width="1100" height="720" alt="Accueil de Vyro Launcher"></figure>
+</section>
+<section class="wrap" id="actus"><div class="eyebrow">02 &nbsp; / &nbsp; LE JOURNAL</div><h2>Actualités</h2><div id="news"><a href="actualites.md">Lire les actualités →</a></div></section>
+<section class="wrap install" id="installation"><div><div class="eyebrow">03 &nbsp; / &nbsp; WINDOWS</div><h2>Installation</h2><p>Le client Vyro fonctionne sur Fabric 26.2. Les données de jeu restent dans <code>%APPDATA%\Vyro</code>.</p>
+<a id="setup" class="cta" href="#accueil">Télécharger Vyro ↓</a>
+</div><div>
+<details open><summary>Comment démarrer ?</summary><p>Exécute l’installateur Windows x64, puis ouvre Profils pour choisir ton pseudo. Sélectionne Vyro 26.2 et clique sur Jouer. Prévois une connexion Internet au premier lancement pour les fichiers du jeu.</p></details>
+<details><summary>Comment ouvrir plusieurs clients ?</summary><p>Une fois la première partie lancée, reviens dans Profils et choisis un autre pseudo. Clique à nouveau sur Jouer. Un seul client peut utiliser un profil à la fois.</p></details>
+<details><summary>Puis-je rejoindre tous les serveurs ?</summary><p>Les profils sont locaux. Les serveurs qui imposent l’authentification Microsoft et Realms ne sont pas accessibles avec ces profils.</p></details>
+<details><summary>Version JAR et vérification</summary><p><a id="jar" href="latest.json">Version JAR</a> · Java 25 requis pour le JAR seul.</p><code id="digest"></code></details>
+</div></section>
+</main><footer class="wrap"><img src="vyro.png" width="82" alt="Vyro"><small>Projet indépendant, sans affiliation à Mojang ou Microsoft.</small><a href="#accueil">Haut de page ↑</a></footer>
+</body></html>
