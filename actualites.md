@@ -1,5 +1,12 @@
 # Actualités de Vyro
 
+## Une pause aux couleurs de Vyro
+**Menus et icônes • 0.6.3**
+
+Appuie sur Échap pour voir ton pseudo et le port de ta partie si tu partages ton monde. Les options reprennent le style verre de Vyro et les curseurs laissent les valeurs bien visibles.
+
+Pour corriger l’icône des raccourcis Windows, relance l’installateur 0.6.3 après avoir fermé le jeu et le launcher.
+
 ## Deux profils dans le même monde
 **Partage local • 0.6.2**
 
