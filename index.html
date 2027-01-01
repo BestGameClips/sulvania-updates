@@ -1,0 +1,9 @@
+<!doctype html><html lang="fr"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sulvania Launcher</title><style>
+body{background:radial-gradient(ellipse at top right,#412663,#110e1c 70%);color:white;min-height:100vh;margin:0;display:grid;place-items:center;font:17px/1.6 system-ui}main{max-width:640px;padding:32px}h1{font-size:clamp(36px,7vw,68px);line-height:1.04;margin:22px 0}p{color:#d5c9e6}small{color:#caaffc;letter-spacing:3px}a{display:inline-block;background:#8754ed;color:white;border-radius:12px;padding:13px 22px;text-decoration:none;font-weight:bold}a:hover{background:#9768ff}code{overflow-wrap:anywhere;font-size:13px}
+</style><main><small>WINDOWS  /  JAVA 25</small><h1>Sulvania Launcher</h1>
+<p>Un espace dédié à tes parties locales Minecraft Java. Choisis ton profil et ta version, puis lance le jeu.</p>
+<a id="download">Chargement…</a><p>Place le fichier dans un dossier accessible en écriture. Lance-le avec Java 25.</p>
+<code>java -jar Sulvania-Launcher.jar</code><p id="hash"></p>
+<p>Projet indépendant. Minecraft est distribué séparément. Une session locale ne permet pas de rejoindre les serveurs qui exigent un compte Microsoft.</p></main>
+<script>fetch('latest.json').then(r=>r.json()).then(v=>{if(!/^\d+\.\d+\.\d+$/.test(v.version))throw Error();const a=document.querySelector('a');a.textContent='Télécharger la version '+v.version;a.href=v.version+'/Sulvania-Launcher.jar';const c=document.createElement('code');c.textContent='SHA-256 · '+v.sha256;document.querySelector('#hash').append(c)}).catch(()=>document.querySelector('a').textContent='Version indisponible')</script></html>
